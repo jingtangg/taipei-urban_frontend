@@ -93,7 +93,7 @@ export function useDistrictLayer(
           type: "district_marker",
         });
       })
-      .filter((f): f is Feature => f !== null);
+      .filter((f): f is Feature<Point> => f !== null);
 
     const markerLayer = new VectorLayer({
       source: new VectorSource({ features: markerFeatures }),
