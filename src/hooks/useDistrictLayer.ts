@@ -37,7 +37,7 @@ import { useZoomLevel } from "./useZoomLevel";
 /**
  * 計算風險等級顏色（供文字標籤邊框使用）
  */
-function getRiskColor(narrowDensity: number): string {
+export function getRiskColor(narrowDensity: number): string {
   if (narrowDensity >= 20) return 'rgba(255, 120, 168, 0.96)'
   if (narrowDensity >= 7)  return 'rgba(255, 136, 24, 0.9)'
   if (narrowDensity >= 2)  return 'rgba(255, 170, 0, 0.85)'
